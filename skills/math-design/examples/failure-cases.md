@@ -1,6 +1,6 @@
-# Failure cases · Diagnose the first divergence
+# Failure cases
 
-| Observation | Discriminating check | Possible correction |
+| Observation | Check | Possible correction |
 | --- | --- | --- |
 | A polished rendering lost the character of the draft | Compare the clean versions at their intended size. Which chosen relationship changed? | Restore that choice in the model, or revisit the concept if the draft itself missed the brief |
 | A constraint keeps undoing an intentional choice | Check whether the rule comes from the brief, a dependency or a convenient default | Keep the actual requirement. Remove or relax the incidental rule and inspect again |
@@ -11,5 +11,3 @@
 | A narrow screen clips a label | Measure the loaded text, available space and actual wrapping | Reflow the affected group and recompute dependent anchors |
 | A stationary feature moves during an unrelated edit | Replay the same input with a stable seed and compare local and parent frames | Separate accidental dependencies or unstable indexing |
 | A check reports zero error while the artwork is wrong | Compare the observed output with the requested behavior using an independent measurement | Replace a comparison that computes both sides from the same expression |
-
-Treat these as diagnostic examples. Let the actual work determine which observations matter. If a check contradicts an intentional visual choice, verify the requirement before altering the work.

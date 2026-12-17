@@ -1,0 +1,16 @@
+'use strict';
+const assert = require('node:assert/strict');
+const { bloom } = require('../examples/bloom.cjs');
+const plain = bloom();
+const wire = bloom({guides:true});
+const contours = svg => [...svg.matchAll(/<path id="p(\d+)" d="([^"]+)"/g)].map(m=>m[2]);
+assert.equal(contours(plain).length,164);
+assert.deepEqual(contours(plain),contours(wire));
+assert.equal(plain,bloom({seed:19,count:164}));
+assert.notDeepEqual(contours(plain),contours(bloom({seed:20})));
+assert.equal(contours(bloom({count:120})).length,120);
+assert.doesNotMatch(plain, /NaN|Infinity|<image|<script|clip-path="url\(#wire\)"/);
+assert.match(wire,/clip-path="url\(#wire\)"/);
+assert.throws(()=>bloom({count:-1}));
+assert.throws(()=>bloom({seed:0.2}));
+console.log('Verified repeatable geometry and identical contours in both views.');

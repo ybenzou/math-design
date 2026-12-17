@@ -1,4 +1,4 @@
-# Coordinate mapping · 坐标与投影
+# Coordinate mapping
 
 Map the chosen design with a plot, a construction layer or executable layout data. Extract regions and anchors from the concept or existing draft. Reuse these values for the final geometry. Tick spacing belongs to the plot and imposes no grid on the composition.
 

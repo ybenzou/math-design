@@ -1,6 +1,4 @@
-# Preserving visual intent through an edit · 在调整中保留视觉意图
-
-Use this example after choosing a direction. The dimensions illustrate one choice.
+# Preserving visual intent through an edit
 
 ## What should survive?
 
@@ -26,4 +24,4 @@ Distances here include the visible stroke width. Use positive overlap and nonneg
 
 With left = 100, bottom = 20, top = 80, inkLeft = 124, desired overlap 12 and clearance 6, the anchor is (112, 50). Change the caption to left = 40, bottom = 10, top = 110, inkLeft = 55. Expect (49, 60). The contact survives and the nearer lettering still has 6 units of clearance.
 
-If inkLeft becomes 44, the requested clearance consumes the available margin. Revisit the space or the composition. A silent snap to the edge discards the intended contact. Compare the clean rendering with the original sketch, including the weight of the stroke at output size. An acceptable distance alone cannot tell you whether it still reads as intended.
+If inkLeft becomes 44, the requested clearance consumes the available margin. Revisit the space or the composition. A silent snap to the edge discards the intended contact. Compare the clean rendering with the original sketch, including the weight of the stroke at output size.

@@ -1,4 +1,4 @@
-# Verification · 复查与修订
+# Verification
 
 View the result at its intended size with diagnostics hidden. Compare it with the chosen direction. If the idea no longer comes through, distinguish a weak concept from a lost relationship before changing the geometry. Check the clean rendering again after the change.
 

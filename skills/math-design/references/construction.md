@@ -1,4 +1,4 @@
-# From inputs to geometry · 共享数据与构造
+# From inputs to geometry
 
 ## Make the dependency explicit
 
